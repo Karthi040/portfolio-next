@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 @theme inline {
@@ -13,32 +14,40 @@
   --font-body: var(--font-manrope);
 }
 
+/* Light Theme */
 :root {
   color-scheme: light;
-  --background: #f7f5f0;
-  --surface: #ffffff;
-  --foreground: #14213d;
-  --muted: #4a5568;
-  --primary: #2563eb;
-  --accent: #ff7139;
-  --golden: #f4c95d;
-  --cyan-accent: #67e8f9;
-  --border: rgba(20, 33, 61, 0.14);
-  --selection: rgba(37, 99, 235, 0.18);
+
+  --background: #F8F8FC;
+  --surface: #FFFFFF;
+  --foreground: #171725;
+  --muted: #68687A;
+
+  --primary: #6D4AFF;
+  --accent: #FF5C8A;
+  --golden: #E9B949;
+  --cyan-accent: #57C7D4;
+
+  --border: rgba(23, 23, 37, 0.12);
+  --selection: rgba(109, 74, 255, 0.16);
 }
 
+/* Dark Theme */
 .dark {
   color-scheme: dark;
-  --background: #0b1226;
-  --surface: #14213d;
-  --foreground: #f7f5f0;
-  --muted: #a9b4cc;
-  --primary: #6c9bff;
-  --accent: #ff8658;
-  --golden: #f4c95d;
-  --cyan-accent: #67e8f9;
-  --border: rgba(247, 245, 240, 0.15);
-  --selection: rgba(108, 155, 255, 0.24);
+
+  --background: #0D0D14;
+  --surface: #171722;
+  --foreground: #F5F3FF;
+  --muted: #A5A3B8;
+
+  --primary: #A995FF;
+  --accent: #FF7FA7;
+  --golden: #E9C66D;
+  --cyan-accent: #70DCE6;
+
+  --border: rgba(245, 243, 255, 0.12);
+  --selection: rgba(169, 149, 255, 0.23);
 }
 
 * {

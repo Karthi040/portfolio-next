@@ -1,0 +1,27 @@
+KARTHI PORTFOLIO - INTEGRATED PROJECT UPDATE
+
+This archive combines the source files from your uploaded public.zip with the
+configuration and package files from your second ZIP.
+
+Work gallery:
+- Added all 26 supplied live website projects at the beginning of src/data/projects.ts.
+- Preserved the five existing portfolio projects after those entries.
+- Added 26 custom SVG thumbnails under public/projects/.
+- Project links open the supplied live websites from each project detail page.
+- Mini Mirth is labelled WooCommerce (as supplied).
+- The Cake Shop is labelled Core PHP / frontend design (as supplied).
+- Sibi Steels is labelled React.js (as supplied).
+- Other website technologies are not guessed; neutral Website design / Frontend development
+  labels are used until you confirm their exact stacks.
+- Thumbnails are designed placeholder-style portfolio artwork, not live-site screenshots.
+
+The homepage currently displays projects.slice(0, 4), so it will now show the first
+four supplied website projects. The Work page lists all 31 entries.
+
+After extracting this archive into your project folder, run:
+  npm ci
+  npm run typecheck
+  npm run lint
+  npm run build
+
+Do not overwrite your local .env files if you have any. None were included in the uploads.

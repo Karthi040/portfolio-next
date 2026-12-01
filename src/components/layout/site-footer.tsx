@@ -8,7 +8,7 @@ export function SiteFooter() {
       <div className="container-shell grid gap-10 py-12 md:grid-cols-[1fr_auto] md:items-end">
         <div>
           <p className="font-display text-lg font-bold tracking-[0.06em]">
-            KARTHI SUBRAMANI
+            KARTHI S
           </p>
           <p className="mt-3 max-w-md text-sm leading-7 text-muted">
             Web Developer / Frontend Developer — building responsive websites

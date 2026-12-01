@@ -27,7 +27,7 @@ export function SiteHeader() {
           className="font-display text-sm font-bold tracking-[0.08em] sm:text-base"
           onClick={() => setMenuOpen(false)}
         >
-          KARTHI SUBRAMANI
+          KARTHI S
         </Link>
 
         <nav aria-label="Main navigation" className="hidden items-center gap-6 lg:flex">

@@ -3,12 +3,12 @@ import type { SocialLink } from "@/types/portfolio";
 export const socialLinks: SocialLink[] = [
   {
     label: "LinkedIn",
-    href: "[ADD LINKEDIN URL]",
+    href: "https://www.linkedin.com/in/karthi-s-5a5b291a4/",
     isPlaceholder: true,
   },
   {
     label: "GitHub",
-    href: "[ADD GITHUB URL]",
+    href: "https://github.com/Karthi040/",
     isPlaceholder: true,
   },
   {

@@ -10,7 +10,7 @@ export const profile = {
   careerGoal:
     "I want to grow as a professional web developer by working on real-world projects, learning modern technologies, collaborating with experienced developers and contributing to products that solve practical problems.",
   highlights: [
-    "Worked on 15+ websites at Byzero Technologies",
+    "Worked on 20+ websites at Byzero Technologies",
     "WordPress development and customisation",
     "Theme and plugin customisation",
     "Figma-to-frontend implementation",
